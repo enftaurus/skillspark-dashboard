@@ -1,4 +1,4 @@
-import { LayoutDashboard, FileUp, Brain, BarChart3, LogOut, Zap } from "lucide-react";
+import { LayoutDashboard, FileUp, Brain, BarChart3, LogOut, Zap, Monitor } from "lucide-react";
 import { NavLink } from "@/components/NavLink";
 import { useAuth } from "@/contexts/AuthContext";
 import { useNavigate } from "react-router-dom";
@@ -18,6 +18,7 @@ const navItems = [
   { title: "Dashboard", url: "/dashboard", icon: LayoutDashboard },
   { title: "Upload Resume", url: "/upload-resume", icon: FileUp },
   { title: "Generate Quiz", url: "/quiz/generate", icon: Brain },
+  { title: "Mock Interview", url: "/interview", icon: Monitor },
   { title: "Analytics", url: "/analytics", icon: BarChart3 },
 ];
 
